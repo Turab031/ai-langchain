@@ -1,0 +1,44 @@
+{
+  "project": {
+    "name": "AI Knowledge Hub",
+    "version": "1.0.0",
+    "description": "A sample JSON file for testing LangChain JSONLoader."
+  },
+  "developer": {
+    "name": "Turab",
+    "role": "Full Stack Developer",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      ".NET",
+      "Docker"
+    ]
+  },
+  "documents": [
+    {
+      "id": 1,
+      "title": "Getting Started with RAG",
+      "content": "Retrieval-Augmented Generation (RAG) combines information retrieval with large language models. It retrieves relevant documents and uses them to generate grounded answers.",
+      "tags": ["AI", "RAG", "LLM"]
+    },
+    {
+      "id": 2,
+      "title": "What is Docker?",
+      "content": "Docker packages an application and its dependencies into containers. Containers help developers run applications consistently across different environments.",
+      "tags": ["Docker", "DevOps", "Containers"]
+    },
+    {
+      "id": 3,
+      "title": "What is an API?",
+      "content": "An API defines how software components communicate. REST APIs commonly use HTTP methods such as GET, POST, PUT, PATCH, and DELETE.",
+      "tags": ["API", "Backend", "Web Development"]
+    }
+  ],
+  "settings": {
+    "language": "English",
+    "is_active": true,
+    "max_results": 5
+  }
+}
